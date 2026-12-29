@@ -1,6 +1,6 @@
 # About
 RCJ Rescue Maze  
-Eltanin 2026 software  
+Eltanin 2027 software  
 
 京都ノードの機体で使用したプログラムです。
   
